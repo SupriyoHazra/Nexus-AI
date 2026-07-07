@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus AI</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <h2>🚀 Nexus AI</h2>
+        <div class="model-selector">
+
+    <label>AI Model</label>
+
+    <select id="model">
+
+        <option value="gemini">Gemini 2.5 Flash</option>
+
+    </select>
+
+</div>
+
+        <button id="newChat">
+            + New Chat
+        </button>
+        <button id="clearChat">
+    🗑 Clear Chats
+</button>
+
+        <div class="history">
+
+            <h3>Recent Chats</h3>
+
+            <ul id="historyList"></ul>
+
+        </div>
+
+        <p class="version">
+            Version 2.0
+        </p>
+
+    </div>
+
+    <!-- Chat Area -->
+    <div class="chat-area">
+
+        <div id="chatBox" class="chat-box">
+
+            <div class="message bot">
+
+                <div class="avatar">🤖</div>
+
+                <div class="text">
+                    Hello! I am <b>Nexus AI</b>.<br>
+                    How can I help you today?
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input
+                id="message"
+                type="text"
+                placeholder="Ask anything..."
+            >
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="/static/js/history.js"></script>
+<script src="/static/js/script.js"></script>
+
+
+
+</body>
+
+</html>
